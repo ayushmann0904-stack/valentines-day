@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Be My Valentine ❤️</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        font-family: 'Segoe UI', sans-serif;
+        color: white;
+        text-align: center;
+    }
+
+    .box {
+        background: rgba(255,255,255,0.15);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        max-width: 400px;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 10px;
+        transition: 0.3s;
+    }
+
+    .yes {
+        background: #ff4d6d;
+        color: white;
+    }
+
+    .no {
+        background: #ffffff;
+        color: #ff4d6d;
+        position: relative;
+    }
+
+    .card {
+        display: none;
+    }
+
+    .heart {
+        font-size: 50px;
+        animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+</style>
+</head>
+<body>
+
+<div class="box" id="question">
+    <h1>Will you be my Valentine? 💕</h1>
+    <button class="yes" onclick="showCard()">Yes 💖</button>
+    <button class="no" onmouseover="moveNo()">No 💔</button>
+</div>
+
+<div class="box card" id="card">
+    <div class="heart">❤️</div>
+    <h1>Happy Valentine’s Day!</h1>
+    <p>
+        My love,<br><br>
+        You make my world brighter i loveee youuu till the end meri jaaannn muwahhhhh muwahhhhhhhh  you are the bestest choice of my life till the end of my life i will never leave you and will shaadi toghther for sureeee💕💋💋💋❤️❤️❤️❤️🫂🫂🫂🫂
+    </p>
+    <p><strong>Forever yours,</strong><br>— ayushman 💗🫶🏻</p>
+</div>
+
+<script>
+function showCard() {
+    document.getElementById("question").style.display = "none";
+    document.getElementById("card").style.display = "block";
+}
+
+function moveNo() {
+    const noBtn = document.querySelector(".no");
+    const x = Math.random() * 200 - 100;
+    const y = Math.random() * 200 - 100;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+}
+</script>
+
+</body>
+</html>
